@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Саморазвитие и Дневник</title>
+    <link rel="stylesheet" href="/style/journal.css">
+</head>
+<body>
+
+<section class="slider-section">
+    <h2>Библиотека роста</h2>
+    <div class="book-slider" id="bookSlider">
+    </div>
+</section>
+
+<section class="diary-section">
+    <div class="diary-controls">
+        <button onclick="setMode('text')" id="btnText" class="active">🖊️ Текст</button>
+        <button onclick="setMode('draw')" id="btnDraw">🎨 Рисовать</button>
+        <button onclick="clearCanvas()">🗑️ Очистить</button>
+        <input type="color" id="colorPicker" value="#463366">
+    </div>
+
+    <div class="diary-container">
+        <canvas id="diaryCanvas"></canvas>
+        
+        <div class="diary-paper">
+            <div class="diary-header">
+                <input type="text" placeholder="ТЕМА ДНЯ:" class="title-input">
+                <div class="date-row"><p>ДАТА: ________</p><p>Пн  Вт  Ср  Чт  Пт  Сб  Вс</p></div>
+            </div>
+            
+            <div class="diary-content">
+                <div class="question-block">
+                    <h3>Я благодарю за то, что:</h3>
+                    <div class="lines" contenteditable="true" id="save-1">1. <br>2. <br>3. </div>
+                </div>
+                
+                <div class="question-block">
+                    <h3>Что сделает сегодняшний день замечательным?</h3>
+                    <div class="lines" contenteditable="true" id="save-2"></div>
+                </div>
+
+                <div class="grid-area" contenteditable="true" id="save-3" placeholder="Заметки в клетку...">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+<script src="/js/journal.js"></script>
+</html>

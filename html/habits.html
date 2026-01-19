@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трекер привычек</title>
+    <link rel="stylesheet" href="/style/habits.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Трекер Привычек</h1>
+        <div class="controls">
+            <input type="text" id="habitInput" placeholder="Введите новую привычку...">
+            <button id="addHabitBtn">Добавить</button>
+        </div>
+    </header>
+
+    <div class="table-wrapper">
+        <table id="habitTable">
+            <thead>
+                <tr id="headerRow">
+                    <th class="habit-col">Привычка</th>
+                    <th class="delete-col"></th>
+                    </tr>
+            </thead>
+            <tbody id="habitBody">
+                </tbody>
+        </table>
+    </div>
+</div>
+</body>
+<script src="/js/habits.js"></script>
+</html>

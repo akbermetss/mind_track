@@ -1,0 +1,100 @@
+:root {
+  --primary: #A927F5;
+  --secondary: #D96BFA;
+  --accent: #A474FC;
+  --dark: #463366;
+  --soft: #493B96;
+  --bg: #f6f2fb;
+  --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--dark);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+h1 { color: var(--primary); margin: 0; }
+
+.controls { display: flex; gap: 10px; }
+
+input {
+    padding: 10px;
+    border: 2px solid var(--bg);
+    border-radius: 8px;
+    outline: none;
+    width: 250px;
+}
+
+input:focus { border-color: var(--accent); }
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background: var(--secondary); }
+
+/* Таблица */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #eee;
+    padding: 10px;
+    text-align: center;
+}
+
+.habit-col {
+    text-align: left;
+    min-width: 200px;
+    font-weight: bold;
+    background-color: var(--bg);
+}
+
+thead th:not(.habit-col) {
+    background-color: var(--soft);
+    color: white;
+    font-size: 0.8em;
+    min-width: 30px;
+}
+
+/* Чекбоксы */
+input[type="checkbox"] {
+    cursor: pointer;
+    accent-color: var(--primary);
+    width: 18px;
+    height: 18px;
+}
+
+tr:hover { background-color: #f9f7ff; }

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MindTrack - для твоего развития</title>
+    <link rel="stylesheet" href="/style/style.css">
+</head>
+<body>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-glass">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h2>Регистрация</h2>
+            <form id="registrationForm">
+                <div class="input-group">
+                    <input type="text" id="regName" placeholder="Ваше имя" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="regEmail" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="regPassword" placeholder="Придумайте пароль" required>
+                    <small>Мин. 8 символов, 1 цифра, 1 спец. знак (@#$%^&*)</small>
+                </div>
+                <button type="submit" class="submit-btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+    <header class="header">
+        <div class="logo">MindTrack</div>
+        <nav>
+            <a href="habits.html">Трекер привычек</a>
+            <a href="planner.html">Твой планер</a>
+            <a href="journal.html">Дневник</a>
+            <button id="signUpBtn" class="nav-signup-btn">Sign up</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="slider">
+            <div class="slide active">Discipline creates freedom.</div>
+            <div class="slide">Small habits build great minds.</div>
+            <div class="slide">Consistency beats motivation.</div>
+            <div class="slide">Your future is created daily.</div>
+            <div class="slide">Focus on progress, not perfection.</div>
+            <div class="slide">Train your mind like a muscle.</div>
+            <div class="slide">Clarity comes from structure.</div>
+            <div class="slide">Your habits define your life.</div>
+            <div class="slide">Plan your day. Own your life.</div>
+            <div class="slide">Self-discipline is self-respect.</div>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>A planner for discipline and mental growth</h2>
+        <p>
+            MindTrack is a digital space for people who want structure, clarity and progress.
+            Here you can plan your days, track habits, reflect in your journal and build
+            discipline step by step — aesthetically and consciously.
+        </p>
+
+        <div class="features">
+            <div class="feature-card">Трекер привычек</div>
+            <div class="feature-card">План по календарю</div>
+            <div class="feature-card">Заметки</div>
+        </div>
+    </section>
+</body>
+<script src="../js/main.js"></script>
+</html>
