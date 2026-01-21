@@ -1,47 +1,66 @@
 //Слайдер 
 const books = [
-    { img: "../images/12weeks.jpg" },
-    { img: "../images/48.jpg" },
-    { img: "../images/alchemist.jpg" },
-    { img: "../images/atom.jpg" },
-    { img: "../images/magic_morning.jpg" },
-    { img: "../images/sila_podsoznania.jpg" },
-    { img: "../images/sila_voli.jpg" },
-    { img: "../images/tonkoe.jpg" },
-    { img: "../images/vajny_gody.jpg" },
-    { img: "../images/telo.jpg" },
-    { img: "../images/ps.jpg" },
-    { img: "../images/ikigay.jpg" },
-    { img: "../images/ksebe.jpg" },
-    { img: "../images/harvard.jpg" },
-    { img: "../images/self.jpg" }
+    { id: 1, img: "../images/12weeks.jpg" },
+    { id: 2, img: "../images/48.jpg" },
+    { id: 3, img: "../images/alchemist.jpg" },
+    { id: 4, img: "../images/atom.jpg" },
+    { id: 5, img: "../images/magic_morning.jpg" },
+    { id: 6, img: "../images/sila_podsoznania.jpg" },
+    { id: 7, img: "../images/sila_voli.jpg" },
+    { id: 8, img: "../images/tonkoe.jpg" },
+    { id: 9, img: "../images/vajny_gody.jpg" },
+    { id: 10, img: "../images/telo.jpg" },
+    { id: 11, img: "../images/ps.jpg" },
+    { id: 12, img: "../images/ikigay.jpg" },
+    { id: 13, img: "../images/ksebe.jpg" },
+    { id: 14, img: "../images/harvard.jpg" },
+    { id: 15, img: "../images/self.jpg" }
 ];
 
 const slider = document.getElementById('bookSlider');
+
+function createCards() {
+    books.forEach(book => {
+        const card = document.createElement('div');
+        card.className = 'book-card';
+        card.style.cursor = 'pointer';
+        
+        card.onclick = () => {
+            window.location.href = `book.html?id=${book.id}`; 
+        };
+
+        const img = document.createElement('img');
+        img.src = book.img;
+        img.className = 'book-cover';
+
+        card.appendChild(img);
+        slider.appendChild(card);
+    });
+}
+
+createCards();
+
+const clone = slider.innerHTML;
+slider.innerHTML += clone;
+
 let currentPos = 0;
-
-books.forEach(book => {
-    const card = document.createElement('div');
-    card.className = 'book-card';
-
-    const img = document.createElement('img');
-    img.src = book.img;
-    img.alt = book.title;
-    img.className = 'book-cover';
-
-    card.appendChild(img);
-    // card.appendChild();
-    slider.appendChild(card);
-});
+const cardWidth = 170; 
+const totalWidth = cardWidth * books.length; 
 
 setInterval(() => {
-    const cardWidth = 170; // ширина карточки + отступы
     currentPos -= cardWidth;
-
-    if (currentPos <= -(cardWidth * books.length)) {
-        currentPos = 0;
-    }
+    
+ 
+    slider.style.transition = "transform 0.5s ease-in-out";
     slider.style.transform = `translateX(${currentPos}px)`;
+
+    if (Math.abs(currentPos) >= totalWidth) {
+        setTimeout(() => {
+            slider.style.transition = "none"; 
+            currentPos = 0;
+            slider.style.transform = `translateX(0px)`;
+        }, 500);
+    }
 }, 3000);
 
 

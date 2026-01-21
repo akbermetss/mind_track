@@ -2,48 +2,64 @@
 <html>
 <head>
   <meta charset="UTF-8" />
-  <title>План по календарю</title>
+  <title>Write your plans</title>
   <link rel="stylesheet" href="/style/planner.css" />
 </head>
 <body>
+  <div class="container">
+    <div class="planner">
+      <header class="planner-header">
+        <button id="prev">‹</button>
+        <h1 id="monthYear"></h1>
+        <button id="next">›</button>
+      </header>
 
-<div class="planner">
-  <header class="planner-header">
-    <button id="prev">‹</button>
-    <h1 id="monthYear"></h1>
-    <button id="next">›</button>
-  </header>
+      <div class="weekdays">
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+        <div>Sun</div>
+      </div>
 
-  <div class="weekdays">
-    <div>Mon</div>
-    <div>Tue</div>
-    <div>Wed</div>
-    <div>Thu</div>
-    <div>Fri</div>
-    <div>Sat</div>
-    <div>Sun</div>
-  </div>
-
-  <div class="calendar" id="calendar"></div>
-</div>
-
-<section class="focus-section">
-  <div class="focus-timer">
-    <h2>Focus Timer</h2>
-
-    <div class="focus-time">00:00</div>
-
-    <div class="focus-inputs">
-      <input type="number" placeholder="Min" min="0">
-      <input type="number" placeholder="Sec" min="0" max="59">
+      <div class="calendar" id="calendar"></div>
     </div>
+      
+    <section class="focus-section">
+      <h2>Consentrate on the task</h2>
+      <div class="focus-timer">
+        <h2>Focus Timer</h2>
 
-    <div class="focus-buttons">
-      <button>Start</button>
-      <button class="secondary">Reset</button>
-    </div>
+        <div class="focus-time">00:00</div>
+
+        <div class="focus-inputs">
+          <input type="number" placeholder="Min" min="0">
+          <input type="number" placeholder="Sec" min="0" max="59">
+        </div>
+
+        <div class="focus-buttons">
+          <button>Start</button>
+          <button class="secondary">Reset</button>
+        </div>
+      </div>
   </div>
 </section>
-<script src="/js/planner.js"></script>
+<footer class="main-footer">
+        <div class="footer-content">
+            <p class="footer-year">2026 MindTrack </p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/leemiuyns" target="_blank" aria-label="Instagram">
+                    <img src="/images/Instagram_icon.png" alt="Instagram" class="social-icon">
+                </a>
+                <a href="https://t.me/hicuppp" target="_blank" aria-label="Telegram">
+                    <img src="/images/tg_icon.png" alt="Telegram" class="social-icon">
+                </a>
+                </div>
+            <p class="footer-text">This site is for self-growth, dicipline and planning your goals</p>
+        </div>
+</footer>
 </body>
+<script src="/js/planner.js"></script>
 </html>

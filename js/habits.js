@@ -5,14 +5,13 @@ const addHabitBtn = document.getElementById('addHabitBtn');
 
 const DAYS_IN_MONTH = 31;
 
-// 1. Генерируем заголовки дней (1-31)
 for (let i = 1; i <= DAYS_IN_MONTH; i++) {
     const th = document.createElement('th');
     th.textContent = i;
     headerRow.appendChild(th);
 }
 
-// 2. Загрузка данных из LocalStorage
+
 let habits = JSON.parse(localStorage.getItem('myHabits')) || [];
 
 function renderHabits() {

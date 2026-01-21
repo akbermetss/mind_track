@@ -6,7 +6,9 @@
   --dark: #463366;
   --line: #e0d5c5;
 }
-
+.container {
+    min-width: 100%;
+}
 body {
     margin: 0;
     background: var(--bg);
@@ -15,7 +17,7 @@ body {
 h2 {
     color: #463366;
 }
-/* Слайдер */
+
 .slider-section {
     padding: 40px 20px;
     text-align: center;
@@ -29,6 +31,8 @@ h2 {
     gap: 20px;
     transition: transform 0.5s ease-in-out;
     padding: 20px;
+    width: max-content; 
+    will-change: transform;
 }
 
 .book-card {
@@ -47,6 +51,9 @@ h2 {
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
     padding: 15px;
     text-align: center;
+    width: 150px; 
+    margin-right: 20px; 
+    flex-shrink: 0;
 }
 
 .book-card:hover {
@@ -61,7 +68,7 @@ h2 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: flex-end; /* Текст внизу */
+    justify-content: flex-end; 
     overflow: hidden;
     border-radius: 10px;
     transition: transform 0.3s ease;
@@ -164,3 +171,4 @@ button {
 }
 
 button.active { background: var(--primary); color: white; }
+

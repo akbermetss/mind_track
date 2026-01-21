@@ -28,9 +28,9 @@
     <header class="header">
         <div class="logo">MindTrack</div>
         <nav>
-            <a href="habits.html">Трекер привычек</a>
-            <a href="planner.html">Твой планер</a>
-            <a href="journal.html">Дневник</a>
+            <a href="habits.html">Habits</a>
+            <a href="planner.html">Planner</a>
+            <a href="journal.html">Journal & Books</a>
             <button id="signUpBtn" class="nav-signup-btn">Sign up</button>
         </nav>
     </header>
@@ -59,11 +59,103 @@
         </p>
 
         <div class="features">
-            <div class="feature-card">Трекер привычек</div>
-            <div class="feature-card">План по календарю</div>
-            <div class="feature-card">Заметки</div>
+            <div class="feature-card">Habit tracker</div>
+            <div class="feature-card">Planner</div>
+            <div class="feature-card">Notes</div>
         </div>
     </section>
+    <section class="video-section">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+        <section class="video-section reveal-section">
+            <div class="video-container">
+                <h2 class="video-title">Recommendations</h2>
+    
+                <div class="swiper myVideoSwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div id="player1" class="yt-player" data-video-id="yOGY_5x_OSs"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player2" class="yt-player" data-video-id="-pu93aq9uP4"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="srQNyCdwNjQ"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="0Ni00XDSd6E"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="_sO9Bj02WSs"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="txolv0XRICs"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="qJQcQT99nBU"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="Rkq3zVEKwYI"></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div id="player3" class="yt-player" data-video-id="75Bex1nOx2E"></div>
+                        </div>
+                    </div>
+      
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </div>
+            </div>
+        </section>
+
+        <script src="https://www.youtube.com/iframe_api"></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    </section>
+
+    <section class="mbti-section">
+        <div class="mbti-card" id="mbti-card">
+            <div class="mbti-header">
+                <h2>Тест на тип личности (MBTI)</h2>
+                <div class="progress-container">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p id="question-number">Вопрос 1 из 25</p>
+            </div>
+
+            <div id="quiz-content">
+                <h3 id="question-text">Загрузка вопроса...</h3>
+                <div class="mbti-options">
+                    <button class="mbti-btn btn-agree" onclick="processAnswer(2)">Полностью согласен</button>
+                    <button class="mbti-btn btn-agree-light" onclick="processAnswer(1)">Скорее согласен</button>
+                    <button class="mbti-btn btn-neutral" onclick="processAnswer(0)">Нейтрально</button>
+                    <button class="mbti-btn btn-disagree-light" onclick="processAnswer(-1)">Скорее не согласен</button>
+                    <button class="mbti-btn btn-disagree" onclick="processAnswer(-2)">Полностью не согласен</button>
+                </div>
+            </div>
+
+            <div id="result-content" style="display: none;">
+                <div class="result-badge" id="type-code">INTJ</div>
+                <h3 id="type-title">Стратег</h3>
+                <p id="type-description"></p>
+                <button class="mbti-btn restart-btn" onclick="location.reload()">Пройти еще раз</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p class="footer-year">2026 MindTrack </p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/leemiuyns" target="_blank" aria-label="Instagram">
+                    <img src="/images/Instagram_icon.png" alt="Instagram" class="social-icon">
+                </a>
+                <a href="https://t.me/hicuppp" target="_blank" aria-label="Telegram">
+                    <img src="/images/tg_icon.png" alt="Telegram" class="social-icon">
+                </a>
+                </div>
+            <p class="footer-text">This site is for self-growth, dicipline and planning your goals</p>
+        </div>
+    </footer>
 </body>
 <script src="../js/main.js"></script>
 </html>

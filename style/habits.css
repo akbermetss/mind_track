@@ -23,6 +23,7 @@ body {
     padding: 25px;
     border-radius: 15px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    /* margin-bottom: 200px; */
 }
 
 header {
@@ -58,7 +59,7 @@ button {
 
 button:hover { background: var(--secondary); }
 
-/* Таблица */
+
 .table-wrapper {
     overflow-x: auto;
 }
@@ -89,7 +90,6 @@ thead th:not(.habit-col) {
     min-width: 30px;
 }
 
-/* Чекбоксы */
 input[type="checkbox"] {
     cursor: pointer;
     accent-color: var(--primary);
@@ -98,3 +98,4 @@ input[type="checkbox"] {
 }
 
 tr:hover { background-color: #f9f7ff; }
+
